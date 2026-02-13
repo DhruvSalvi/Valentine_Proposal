@@ -1,0 +1,51 @@
+.heading{
+    font-family: 'Love Ya Like A Sister', cursive;
+    font-weight: 400;
+    font-style: normal;
+    margin-left: 360px;
+}
+
+.slider-img {
+  height: 100vh;
+  object-fit: cover;
+}
+
+
+/* body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+} */
+
+.image-container {
+  position: relative;
+}
+
+.heart {
+  position: absolute;
+  bottom: 0;
+  color: pink;
+  animation: floatUp linear forwards;
+  user-select: none;
+  pointer-events: none;
+  filter: drop-shadow(0 0 8px pink);
+}
+
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(0.7);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-300px) scale(1.4);
+    opacity: 0;
+  }
+}
+
